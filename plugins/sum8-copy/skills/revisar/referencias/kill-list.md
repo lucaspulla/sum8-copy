@@ -119,6 +119,11 @@ edição. Procure o grupo.
 
 ## 6. Notas por formato (o objetivo muda o que é tique)
 
+- **Anúncio do Meta: atributo pessoal é P0.** Texto que supõe a saúde, o corpo, as finanças, a
+  religião, a orientação ou a situação jurídica de quem lê ("Você tem dor nas costas?", "Seu médico
+  falou em hérnia?", "Está endividado?") faz o anúncio ser reprovado. Conserto: afirmar sobre o
+  assunto ("Dor nas costas que volta tem explicação") ou falar de "quem" ("Para quem trabalha
+  sentado"). Promessa de resultado garantido de saúde, peso ou dinheiro também é P0.
 - **Anúncio (Meta e Google), resposta direta.** Tolera mais comando ("clique", "garanta") porque o
   objetivo é ação. Mas o gancho precisa de especificidade, não de caixa alta nem emoji. O erro
   número 1 é gerar várias versões sem diferença de **ângulo**: troca de sinônimo não conta. Cada

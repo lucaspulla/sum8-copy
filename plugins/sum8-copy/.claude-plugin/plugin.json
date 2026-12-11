@@ -1,6 +1,6 @@
 {
   "name": "sum8-copy",
-  "description": "Revisor de copy em português: tira a cara de texto de IA de anúncio, landing page, VSL, e-mail e post. Nota de 0 a 100, cada problema com o trecho citado, versão reescrita e segunda revisão da própria reescrita. Sem instalar nada e sem chave. Feito pela SUM8.",
+  "description": "Copy em português para o Claude Code: escreve (com diagnóstico do público, ângulos e estruturas que venderam) e revisa (tira a cara de texto de IA, nota de 0 a 100, problemas citados e versão reescrita). Sem instalar nada e sem chave. Feito pela SUM8.",
   "author": {
     "name": "SUM8",
     "url": "https://instagram.com/sum8.ag"
@@ -9,13 +9,17 @@
   "repository": "https://github.com/lucaspulla/sum8-copy",
   "license": "MIT",
   "keywords": [
+    "anuncio",
     "copy",
     "copywriting",
-    "anuncio",
+    "google-ads",
+    "headline",
     "landing-page",
-    "vsl",
-    "revisao",
+    "meta-ads",
     "portugues",
-    "sum8"
+    "redacao",
+    "revisao",
+    "sum8",
+    "vsl"
   ]
 }

@@ -37,6 +37,8 @@ tutorial abaixo, em poucas linhas:
 4. **sua voz:** ela pode guardar exemplos da própria marca em `~/.sum8-copy/meus-exemplos.md`
    (o que ficou bom, o que estava ruim e o conserto) e o revisor passa a calibrar por eles;
 5. **conexões:** nenhuma. Não precisa instalar nada nem criar chave.
+6. **escrever do zero:** `/sum8-copy:escrever` escreve a copy (com diagnóstico do público) e já
+   passa por esta revisão antes de entregar.
 
 ## Entrada
 
