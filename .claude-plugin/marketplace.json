@@ -1,0 +1,18 @@
+{
+  "name": "sum8-copy",
+  "owner": {
+    "name": "SUM8",
+    "url": "https://instagram.com/sum8.ag"
+  },
+  "metadata": {
+    "description": "Revisor de copy em português: tira a cara de texto de IA de anúncio, landing page, VSL, e-mail e post, com nota de 0 a 100, problemas citados e versão reescrita. Sem instalar nada. Feito pela SUM8, agência de performance."
+  },
+  "plugins": [
+    {
+      "name": "sum8-copy",
+      "source": "./plugins/sum8-copy",
+      "description": "Revisor de copy em português: tira a cara de texto de IA de anúncio, landing page, VSL, e-mail e post, com nota de 0 a 100, problemas citados e versão reescrita. Sem instalar nada.",
+      "category": "productivity"
+    }
+  ]
+}
